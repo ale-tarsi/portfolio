@@ -3,12 +3,12 @@ import { ExperienceItem, EducationItem, FocusArea } from "@/types";
 const experienceEN: ExperienceItem[] = [
   {
     company: "IoT & Building Automation Company",
-    role: "Frontend Developer",
+    role: "Software Developer",
     period: "Oct 2024 — Mar 2026",
     location: "Remote, Italy",
     type: "work",
     description:
-      "Frontend development for web and mobile products in an IoT and building automation company, working with Angular, React, Ionic, and Next.js.",
+      "Software development for web and mobile products in an IoT and building automation company, working with Angular, React, Ionic, and Next.js.",
     highlights: [
       "Frontend for real-time monitoring and control web platforms (WebSocket data, scheduling, graphical controls)",
       "Feature modules for a cross-platform mobile app (iOS/Android) with external API integrations",
@@ -20,12 +20,12 @@ const experienceEN: ExperienceItem[] = [
 const experienceIT: ExperienceItem[] = [
   {
     company: "Azienda IoT e Building Automation",
-    role: "Frontend Developer",
+    role: "Sviluppatore software",
     period: "Ott 2024 — Mar 2026",
     location: "Da remoto, Italia",
     type: "work",
     description:
-      "Sviluppo frontend per prodotti web e mobile in un'azienda IoT e building automation, con Angular, React, Ionic e Next.js.",
+      "Sviluppo software per prodotti web e mobile in un'azienda IoT e building automation, con Angular, React, Ionic e Next.js.",
     highlights: [
       "Frontend di piattaforme web di monitoraggio e controllo in tempo reale (dati WebSocket, pianificazione, controlli grafici)",
       "Moduli funzionali per un'app mobile cross-platform (iOS/Android) con integrazioni API esterne",
