@@ -72,9 +72,10 @@ const it: Dictionary = {
     heading2: "solidi e progettati con cura",
     heading3: "per PMI e professionisti.",
     description:
-      "Con AtavicoLabs sviluppo software su misura, strumenti operativi e automazioni AI. Raccontami il processo che oggi ti costa più tempo: partiamo da lì. In remoto o a Bologna.",
+      "Con AtavicoLabs sviluppo software su misura, strumenti operativi e automazioni AI. Raccontami il processo che oggi ti costa più tempo: partiamo da lì. In remoto o nelle Marche.",
     primary: "Parliamone",
     secondary: "Di più su di me",
+    studio: "Casi studio su atavicolabs.com →",
   },
 
   about: {
@@ -154,7 +155,7 @@ const it: Dictionary = {
     label: "Contatti",
     heading: "Contattami.",
     description:
-      "Hai un prodotto da costruire o un processo da automatizzare? Scrivimi e ti rispondo con un modo concreto per iniziare — in remoto o a Bologna.",
+      "Hai un prodotto da costruire o un processo da automatizzare? Scrivimi e ti rispondo con un modo concreto per iniziare — in remoto o nelle Marche.",
     nameLabel: "Nome",
     namePlaceholder: "Il tuo nome",
     emailLabel: "Email",
@@ -172,7 +173,7 @@ const it: Dictionary = {
     contactFormAriaLabel: "Modulo di contatto",
     metaTitle: "Contatti",
     metaDescription:
-      "Contatta Alessandro Tarsi — disponibile per progetti di sviluppo e automazione, in remoto o a Bologna.",
+      "Contatta Alessandro Tarsi — disponibile per progetti di sviluppo e automazione, in remoto o nelle Marche.",
   },
 
   notFound: {

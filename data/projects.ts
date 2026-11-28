@@ -9,9 +9,9 @@ const projectsEN: Project[] = [
     slug: "host-operations-platform",
     title: "Host Operations Platform",
     subtitle:
-      "Micro-tool family for short-term rental operations — check-in, channel manager, AI, and workers",
+      "Micro-tools for short-term rental hosts — HostID live, further modules in development",
     description:
-      "A family of integrated tools for short-term rental hosts: HostID for digital check-in and regulatory reporting (Questura, ISTAT) with OCR, a channel manager with Booking.com/Airbnb/Vrbo integrations and AI add-ons, external service coordination, and a workers marketplace in development.",
+      "Tools for short-term rental hosts. HostID — digital pre-check-in with document reading and automatic reporting to Alloggiati Web (Questura) and Ross 1000 (ISTAT) — is live and has been used in two properties. Channel manager, AI add-ons and service coordination are in development.",
     year: "2025/26",
     role: "Full Stack Developer",
     status: "in-progress",
@@ -20,7 +20,7 @@ const projectsEN: Project[] = [
     tags: ["Flutter", "Express.js", "PostgreSQL", "Python", "FastAPI", "n8n", "Docker Compose"],
     body: {
       overview:
-        "Host Operations Platform is a family of micro-tools built around short-term rental operations. HostID handles digital guest check-in, document scanning via OCR, and automated reporting to Questura and ISTAT — available as both web and mobile (Flutter) app. A channel manager integrates with Booking.com, Airbnb, and Vrbo for availability and reservation sync, extended with AI add-ons for automated guest responses and dynamic pricing via n8n workflows and Python microservices. External service providers — cleaning, linen, maintenance — are connected through dedicated APIs. A workers module is in development to function as an Uber-like marketplace connecting hosts with vetted professionals and partner companies.",
+        "Host Operations Platform is a family of micro-tools built around short-term rental operations. HostID, the live module, handles digital guest check-in, document scanning, and automated reporting to Questura and ISTAT — available as both web and mobile (Flutter) app. Further modules are in development: a channel manager for Booking.com, Airbnb, and Vrbo, AI add-ons for guest responses and pricing, integrations with external service providers (cleaning, linen, maintenance), and a marketplace connecting hosts with professionals.",
       context:
         "Short-term rental management in Italy involves regulatory obligations (Questura police reporting, ISTAT statistical submissions) on top of the usual operational complexity of coordinating between booking platforms, guests, and external service providers — each handled in separate tools. The platform was built to consolidate these workflows into a structured system, removing manual handoffs and reducing the surface for operational errors.",
       challenges: [
@@ -32,23 +32,23 @@ const projectsEN: Project[] = [
         {
           title: "Channel manager synchronisation",
           description:
-            "Maintaining consistent availability, reservations, and pricing across Booking.com, Airbnb, and Vrbo required building normalised integration adapters for each platform's API — handling rate limits, sync conflicts, and diverging data models without losing state fidelity.",
+            "In development. Keeping availability, reservations, and pricing consistent across Booking.com, Airbnb, and Vrbo requires normalised adapters for each platform — handling rate limits, sync conflicts, and diverging data models.",
         },
         {
           title: "AI add-on architecture",
           description:
-            "Guest response automation and dynamic pricing were implemented as modular add-ons using n8n for workflow orchestration and Python microservices for model integration. The architecture had to keep AI outputs auditable and controllable — hosts needed visibility and override capability before any automation affected live reservations.",
+            "In development. Guest response automation and dynamic pricing are designed as modular add-ons using n8n and Python microservices, keeping AI outputs auditable — hosts keep visibility and override before any automation affects live reservations.",
         },
         {
           title: "Workers marketplace design",
           description:
-            "Designing an Uber-like coordination layer for cleaning, linen, and maintenance services required modelling availability, job dispatching, and partner onboarding — while keeping the system extensible for the mix of individual professionals and existing service companies joining as partners.",
+            "In design. A coordination layer for cleaning, linen, and maintenance services needs to model availability, job dispatching, and partner onboarding for both individual professionals and service companies.",
         },
       ],
       approach:
-        "HostID built as a Flutter mobile app and web interface, backed by an Express.js API, PostgreSQL database, and API Gateway. OCR processing handled by a dedicated Python FastAPI microservice running in Docker. Channel manager built as a separate module with platform-specific adapters for Booking.com, Airbnb, and Vrbo. AI add-ons orchestrated via n8n with Python microservices for model calls. External service APIs developed as standalone integration points. Workers module under active design and development.",
+        "HostID built as a Flutter mobile app and web interface, backed by an Express.js API, PostgreSQL database, and API Gateway. OCR processing handled by a dedicated Python FastAPI microservice running in Docker. Channel manager, AI add-ons (n8n + Python microservices), and external service integrations are being developed as separate modules. Workers module in design.",
       outcome:
-        "HostID, channel manager, and external service API integrations functional and in use. AI add-ons operational via n8n workflows. Workers marketplace module in development. Mockup with interactive demo planned for portfolio presentation.",
+        "HostID live and used in two properties, with data reaching Alloggiati Web and Ross 1000 without manual transcription; currently paused. Channel manager, AI add-ons, and service integrations in development. Interactive demo in preparation.",
       sections: [
         {
           id: "modules",
@@ -64,14 +64,14 @@ const projectsEN: Project[] = [
             {
               name: "Channel Manager",
               description: "Availability, reservation, and pricing synchronisation across Booking.com, Airbnb, and Vrbo via normalised platform adapters.",
-              status: "Active",
-              statusType: "active",
+              status: "In development",
+              statusType: "pending",
             },
             {
               name: "AI Add-ons",
               description: "Automated guest responses and dynamic pricing via n8n workflow orchestration and Python microservices. Host-controlled, with visibility and override before any automation affects live reservations.",
-              status: "Active",
-              statusType: "active",
+              status: "In development",
+              statusType: "pending",
             },
             {
               name: "Workers Marketplace",
@@ -131,19 +131,19 @@ const projectsEN: Project[] = [
           id: "channel-manager",
           heading: "Channel Manager",
           content:
-            "The channel manager maintains consistent availability, reservations, and pricing across Booking.com, Airbnb, and Vrbo through a set of normalised platform-specific adapters. Each adapter handles the diverging data models, API rate limits, and sync conflict patterns of its respective platform, translating everything into a shared internal representation. This normalised state layer is what allows cross-platform availability and pricing updates to remain consistent without requiring separate logic for each integration.",
+            "In development. The channel manager is designed to maintain consistent availability, reservations, and pricing across Booking.com, Airbnb, and Vrbo through a set of normalised platform-specific adapters. Each adapter handles the diverging data models, API rate limits, and sync conflict patterns of its respective platform, translating everything into a shared internal representation. This normalised state layer is what allows cross-platform availability and pricing updates to remain consistent without requiring separate logic for each integration.",
         },
         {
           id: "ai-addons",
           heading: "AI Add-ons",
           content:
-            "Guest response automation and dynamic pricing are implemented as modular add-ons, orchestrated through n8n workflows with Python microservices handling model integration. The architecture is designed to keep AI outputs auditable and under host control: no automation affects live reservations without host visibility and explicit override capability. This constraint shapes the entire add-on layer — workflows are built around checkpoints rather than fully autonomous execution.",
+            "In development. Guest response automation and dynamic pricing are designed as modular add-ons, orchestrated through n8n workflows with Python microservices handling model integration. The architecture is designed to keep AI outputs auditable and under host control: no automation affects live reservations without host visibility and explicit override capability. This constraint shapes the entire add-on layer — workflows are built around checkpoints rather than fully autonomous execution.",
         },
         {
           id: "service-network",
           heading: "Service Network & Workers",
           list: [
-            "External service APIs — integrations for cleaning, linen, and maintenance service providers are operational and in use.",
+            "External service APIs — integrations for cleaning, linen, and maintenance service providers are in development.",
             "Workers Marketplace — the coordination marketplace connecting hosts with individual professionals and partner companies is currently in development.",
             "The marketplace design models service availability, job dispatching, and partner onboarding — with extensibility for the mix of individual professionals and existing service companies joining as partners.",
           ],
@@ -154,9 +154,9 @@ const projectsEN: Project[] = [
           list: [
             "HostID: Flutter mobile + web frontend, Express.js API, PostgreSQL, API Gateway.",
             "OCR processing: dedicated Python FastAPI microservice, containerised in Docker.",
-            "Channel Manager: separate module with platform-specific adapters for Booking.com, Airbnb, and Vrbo.",
-            "AI Add-ons: n8n for workflow orchestration, Python microservices for model calls.",
-            "Service integrations: standalone API integration points per external service provider.",
+            "Channel Manager (in development): separate module with platform-specific adapters for Booking.com, Airbnb, and Vrbo.",
+            "AI Add-ons (in development): n8n for workflow orchestration, Python microservices for model calls.",
+            "Service integrations (in development): standalone API integration points per external service provider.",
             "Infrastructure: Docker Compose for local and deployment orchestration.",
           ],
           assets: [
@@ -206,7 +206,7 @@ const projectsEN: Project[] = [
       approach:
         "Frontend built with Next.js and React dashboard components. Backend in Python using FastAPI for the API layer, SQLAlchemy as the ORM, and PostgreSQL for persistence. Docker Compose used for local development environment consistency. Data ingestion and normalisation handled in dedicated service modules, separated from API routing to keep each layer testable and replaceable.",
       outcome:
-        "Core platform delivered with statement import, normalisation pipeline, and analytics dashboard functional. The architecture cleanly separates ingestion, storage, and presentation concerns — making it maintainable and straightforward to extend with additional data sources or analytics views.",
+        "Personal project. Core platform built with statement import, normalisation pipeline, and analytics dashboard functional. The architecture cleanly separates ingestion, storage, and presentation concerns — making it maintainable and straightforward to extend with additional data sources or analytics views.",
     },
   },
   {
@@ -310,10 +310,10 @@ const projectsIT: Project[] = [
     slug: "host-operations-platform",
     title: "Host Operations Platform",
     subtitle:
-      "Famiglia di micro-strumenti per la gestione degli affitti brevi — check-in, channel manager, AI e workers",
+      "Micro-strumenti per host di affitti brevi — HostID operativo, altri moduli in sviluppo",
     description:
-      "Una famiglia di strumenti integrati per host di affitti brevi: HostID per il check-in digitale e la reportistica normativa (Questura, ISTAT) con OCR, un channel manager con integrazioni Booking.com/Airbnb/Vrbo e add-on AI, coordinamento di servizi esterni e un marketplace per i lavoratori in sviluppo.",
-    year: "2024",
+      "Strumenti per host di affitti brevi. HostID — pre-check-in digitale con lettura dei documenti e invio automatico ad Alloggiati Web (Questura) e Ross 1000 (ISTAT) — è operativo ed è stato usato in due strutture. Channel manager, add-on AI e coordinamento dei servizi sono in sviluppo.",
+    year: "2025/26",
     role: "Full Stack Developer",
     status: "in-progress",
     featured: true,
@@ -321,7 +321,7 @@ const projectsIT: Project[] = [
     tags: ["Flutter", "Express.js", "PostgreSQL", "Python", "FastAPI", "n8n", "Docker Compose"],
     body: {
       overview:
-        "Host Operations Platform è una famiglia di micro-strumenti costruita attorno alla gestione operativa degli affitti brevi. HostID gestisce il check-in digitale degli ospiti, la scansione dei documenti tramite OCR e la reportistica automatizzata a Questura e ISTAT — disponibile come app web e mobile (Flutter). Un channel manager si integra con Booking.com, Airbnb e Vrbo per la sincronizzazione di disponibilità e prenotazioni, esteso con add-on AI per risposte automatizzate agli ospiti e pricing dinamico tramite workflow n8n e microservizi Python. I fornitori di servizi esterni — pulizie, biancheria, manutenzione — sono connessi tramite API dedicate. Un modulo workers è in sviluppo per funzionare come marketplace simile a Uber che mette in contatto host con professionisti qualificati e aziende partner.",
+        "Host Operations Platform è una famiglia di micro-strumenti costruita attorno alla gestione operativa degli affitti brevi. HostID, il modulo operativo, gestisce il check-in digitale degli ospiti, la scansione dei documenti e la reportistica automatizzata a Questura e ISTAT — disponibile come app web e mobile (Flutter). Altri moduli sono in sviluppo: un channel manager per Booking.com, Airbnb e Vrbo, add-on AI per risposte agli ospiti e pricing, integrazioni con fornitori di servizi esterni (pulizie, biancheria, manutenzione) e un marketplace che mette in contatto host e professionisti.",
       context:
         "La gestione degli affitti brevi in Italia comporta obblighi normativi (segnalazione alle forze di polizia tramite Questura, invio di dati statistici ISTAT) oltre alla complessità operativa del coordinamento tra piattaforme di booking, ospiti e fornitori di servizi esterni — ciascuno gestito con strumenti separati. La piattaforma è stata costruita per consolidare questi workflow in un sistema strutturato, eliminando i passaggi manuali e riducendo le superfici di errore operativo.",
       challenges: [
@@ -333,23 +333,23 @@ const projectsIT: Project[] = [
         {
           title: "Sincronizzazione del channel manager",
           description:
-            "Mantenere disponibilità, prenotazioni e prezzi coerenti su Booking.com, Airbnb e Vrbo ha richiesto la costruzione di adapter di integrazione normalizzati per l'API di ciascuna piattaforma — gestendo rate limit, conflitti di sincronizzazione e modelli di dati divergenti senza perdere la fedeltà dello stato.",
+            "In sviluppo. Mantenere disponibilità, prenotazioni e prezzi coerenti su Booking.com, Airbnb e Vrbo richiede adapter normalizzati per ciascuna piattaforma — gestendo rate limit, conflitti di sincronizzazione e modelli di dati divergenti.",
         },
         {
           title: "Architettura degli add-on AI",
           description:
-            "L'automazione delle risposte agli ospiti e il pricing dinamico sono stati implementati come add-on modulari con n8n per l'orchestrazione dei workflow e microservizi Python per l'integrazione dei modelli. L'architettura doveva mantenere gli output AI verificabili e controllabili — gli host avevano bisogno di visibilità e capacità di override prima che qualsiasi automazione influisse sulle prenotazioni live.",
+            "In sviluppo. L'automazione delle risposte agli ospiti e il pricing dinamico sono progettati come add-on modulari con n8n e microservizi Python, mantenendo gli output AI verificabili — l'host ha visibilità e override prima che un'automazione influisca sulle prenotazioni live.",
         },
         {
           title: "Design del marketplace per i lavoratori",
           description:
-            "Progettare un layer di coordinamento simile a Uber per servizi di pulizie, biancheria e manutenzione ha richiesto la modellazione di disponibilità, dispatching dei lavori e onboarding dei partner — mantenendo il sistema estensibile per il mix di professionisti individuali e aziende di servizi esistenti che si uniscono come partner.",
+            "In progettazione. Un layer di coordinamento per servizi di pulizie, biancheria e manutenzione deve modellare disponibilità, dispatching dei lavori e onboarding dei partner, sia professionisti individuali sia aziende di servizi.",
         },
       ],
       approach:
-        "HostID costruito come app mobile Flutter e interfaccia web, supportato da un'API Express.js, database PostgreSQL e API Gateway. Elaborazione OCR gestita da un microservizio Python FastAPI dedicato in esecuzione in Docker. Channel manager costruito come modulo separato con adapter specifici per piattaforma per Booking.com, Airbnb e Vrbo. Add-on AI orchestrati tramite n8n con microservizi Python per le chiamate ai modelli. API dei servizi esterni sviluppate come punti di integrazione standalone. Modulo workers in progettazione e sviluppo attivo.",
+        "HostID costruito come app mobile Flutter e interfaccia web, supportato da un'API Express.js, database PostgreSQL e API Gateway. Elaborazione OCR gestita da un microservizio Python FastAPI dedicato in esecuzione in Docker. Channel manager, add-on AI (n8n + microservizi Python) e integrazioni con i servizi esterni sono in sviluppo come moduli separati. Modulo workers in progettazione.",
       outcome:
-        "HostID, channel manager e integrazioni API dei servizi esterni funzionali e in uso. Add-on AI operativi tramite workflow n8n. Modulo marketplace per i lavoratori in sviluppo. Mockup con demo interattiva pianificato per la presentazione nel portfolio.",
+        "HostID operativo e usato in due strutture, con dati inviati ad Alloggiati Web e Ross 1000 senza trascrizione manuale; al momento in pausa. Channel manager, add-on AI e integrazioni dei servizi in sviluppo. Demo interattiva in preparazione.",
       sections: [
         {
           id: "modules",
@@ -365,14 +365,14 @@ const projectsIT: Project[] = [
             {
               name: "Channel Manager",
               description: "Sincronizzazione di disponibilità, prenotazioni e prezzi su Booking.com, Airbnb e Vrbo tramite adapter di piattaforma normalizzati.",
-              status: "Operativo",
-              statusType: "active",
+              status: "In sviluppo",
+              statusType: "pending",
             },
             {
               name: "AI Add-on",
               description: "Risposte automatizzate agli ospiti e pricing dinamico tramite orchestrazione workflow n8n e microservizi Python. Sotto controllo dell'host, con visibilità e possibilità di override prima che qualsiasi automazione influisca sulle prenotazioni live.",
-              status: "Operativo",
-              statusType: "active",
+              status: "In sviluppo",
+              statusType: "pending",
             },
             {
               name: "Workers Marketplace",
@@ -432,19 +432,19 @@ const projectsIT: Project[] = [
           id: "channel-manager",
           heading: "Channel Manager",
           content:
-            "Il channel manager mantiene disponibilità, prenotazioni e prezzi coerenti su Booking.com, Airbnb e Vrbo attraverso un set di adapter normalizzati specifici per piattaforma. Ogni adapter gestisce i modelli di dati divergenti, i rate limit delle API e i pattern di conflitto di sincronizzazione della rispettiva piattaforma, traducendo tutto in una rappresentazione interna condivisa. Questo layer di stato normalizzato permette agli aggiornamenti di disponibilità e prezzi cross-platform di rimanere coerenti senza richiedere logica separata per ciascuna integrazione.",
+            "In sviluppo. Il channel manager è progettato per mantenere disponibilità, prenotazioni e prezzi coerenti su Booking.com, Airbnb e Vrbo attraverso un set di adapter normalizzati specifici per piattaforma. Ogni adapter gestisce i modelli di dati divergenti, i rate limit delle API e i pattern di conflitto di sincronizzazione della rispettiva piattaforma, traducendo tutto in una rappresentazione interna condivisa. Questo layer di stato normalizzato permette agli aggiornamenti di disponibilità e prezzi cross-platform di rimanere coerenti senza richiedere logica separata per ciascuna integrazione.",
         },
         {
           id: "ai-addons",
           heading: "AI Add-on",
           content:
-            "L'automazione delle risposte agli ospiti e il pricing dinamico sono implementati come add-on modulari, orchestrati tramite workflow n8n con microservizi Python che gestiscono l'integrazione dei modelli. L'architettura è progettata per mantenere gli output AI verificabili e sotto controllo dell'host: nessuna automazione influisce sulle prenotazioni live senza visibilità dell'host e capacità di override esplicita. Questo vincolo forma l'intero layer degli add-on — i workflow sono costruiti attorno a checkpoint piuttosto che su esecuzione completamente autonoma.",
+            "In sviluppo. L'automazione delle risposte agli ospiti e il pricing dinamico sono progettati come add-on modulari, orchestrati tramite workflow n8n con microservizi Python che gestiscono l'integrazione dei modelli. L'architettura è progettata per mantenere gli output AI verificabili e sotto controllo dell'host: nessuna automazione influisce sulle prenotazioni live senza visibilità dell'host e capacità di override esplicita. Questo vincolo forma l'intero layer degli add-on — i workflow sono costruiti attorno a checkpoint piuttosto che su esecuzione completamente autonoma.",
         },
         {
           id: "service-network",
           heading: "Rete di Servizi e Workers",
           list: [
-            "API servizi esterni — le integrazioni per fornitori di pulizie, biancheria e manutenzione sono operative e in uso.",
+            "API servizi esterni — le integrazioni per fornitori di pulizie, biancheria e manutenzione sono in sviluppo.",
             "Workers Marketplace — il marketplace di coordinamento che mette in contatto host con professionisti individuali e aziende partner è attualmente in sviluppo.",
             "Il design del marketplace modella disponibilità dei servizi, dispatching dei lavori e onboarding dei partner — con estensibilità per il mix di professionisti individuali e aziende di servizi esistenti che si uniscono come partner.",
           ],
@@ -455,9 +455,9 @@ const projectsIT: Project[] = [
           list: [
             "HostID: frontend Flutter mobile + web, API Express.js, PostgreSQL, API Gateway.",
             "Elaborazione OCR: microservizio Python FastAPI dedicato, containerizzato in Docker.",
-            "Channel Manager: modulo separato con adapter specifici per piattaforma per Booking.com, Airbnb e Vrbo.",
-            "AI Add-on: n8n per l'orchestrazione dei workflow, microservizi Python per le chiamate ai modelli.",
-            "Integrazioni di servizi: punti di integrazione API standalone per ciascun fornitore di servizi esterno.",
+            "Channel Manager (in sviluppo): modulo separato con adapter specifici per piattaforma per Booking.com, Airbnb e Vrbo.",
+            "AI Add-on (in sviluppo): n8n per l'orchestrazione dei workflow, microservizi Python per le chiamate ai modelli.",
+            "Integrazioni di servizi (in sviluppo): punti di integrazione API standalone per ciascun fornitore di servizi esterno.",
             "Infrastruttura: Docker Compose per l'orchestrazione locale e di deployment.",
           ],
         },
@@ -470,7 +470,7 @@ const projectsIT: Project[] = [
     subtitle: "Piattaforma full-stack per dati finanziari e analitiche",
     description:
       "Una piattaforma per importare rendiconti finanziari, normalizzare gli eventi delle transazioni e generare dashboard di analisi del portafoglio per monitoraggio e visibilità.",
-    year: "2024",
+    year: "2025",
     role: "Full Stack Developer",
     status: "completed",
     featured: true,
@@ -501,7 +501,7 @@ const projectsIT: Project[] = [
       approach:
         "Frontend costruito con Next.js e componenti dashboard React. Backend in Python con FastAPI per il layer API, SQLAlchemy come ORM e PostgreSQL per la persistenza. Docker Compose utilizzato per la coerenza dell'ambiente di sviluppo locale. Ingestion e normalizzazione dei dati gestite in moduli di servizio dedicati, separati dal routing API per mantenere ogni layer testabile e sostituibile.",
       outcome:
-        "Piattaforma core consegnata con importazione dei rendiconti, pipeline di normalizzazione e dashboard di analisi funzionali. L'architettura separa nettamente le responsabilità di ingestion, storage e presentazione — rendendola manutenibile e semplice da estendere con ulteriori sorgenti dati o viste analitiche.",
+        "Progetto personale. Piattaforma core realizzata con importazione dei rendiconti, pipeline di normalizzazione e dashboard di analisi funzionali. L'architettura separa nettamente le responsabilità di ingestion, storage e presentazione — rendendola manutenibile e semplice da estendere con ulteriori sorgenti dati o viste analitiche.",
     },
   },
   {

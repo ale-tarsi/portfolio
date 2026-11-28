@@ -70,9 +70,10 @@ const en = {
     heading2: "designed with care",
     heading3: "for small businesses and professionals.",
     description:
-      "Through AtavicoLabs I build custom software, operational tools, and AI automations. Tell me about the process that costs you the most time today: we start there. Remote or Bologna-based.",
+      "Through AtavicoLabs I build custom software, operational tools, and AI automations. Tell me about the process that costs you the most time today: we start there. Remote or Marche-based (Italy).",
     primary: "Let’s talk",
     secondary: "More about me",
+    studio: "Case studies on atavicolabs.com →",
   },
 
   about: {
@@ -152,7 +153,7 @@ const en = {
     label: "Contact",
     heading: "Get in touch.",
     description:
-      "Have a product to build or a process to automate? Write to me and I’ll reply with a concrete way to start — remote or based in Bologna.",
+      "Have a product to build or a process to automate? Write to me and I’ll reply with a concrete way to start — remote or based in the Marche region, Italy.",
     nameLabel: "Name",
     namePlaceholder: "Your name",
     emailLabel: "Email",
@@ -170,7 +171,7 @@ const en = {
     contactFormAriaLabel: "Contact form",
     metaTitle: "Contact",
     metaDescription:
-      "Get in touch with Alessandro Tarsi — open to development and automation projects, remote or Bologna-based.",
+      "Get in touch with Alessandro Tarsi — open to development and automation projects, remote or Marche-based.",
   },
 
   notFound: {

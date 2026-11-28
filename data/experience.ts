@@ -8,14 +8,11 @@ const experienceEN: ExperienceItem[] = [
     location: "Remote, Italy",
     type: "work",
     description:
-      "Frontend development across multiple products in an IoT and building automation company. Contributed to web management platforms, a cross-platform mobile app (iOS/Android), real-time control interfaces, and a corporate website revamp — working with Angular, React, Ionic, and Next.js across a range of enterprise clients.",
+      "Frontend development for web and mobile products in an IoT and building automation company, working with Angular, React, Ionic, and Next.js.",
     highlights: [
-      "Built the frontend for a thermal plant management webapp with real-time WebSocket data, a graphical control interface, and weekly scheduling of heating and cooling operations",
-      "Developed feature modules for a real estate mobile app (Ionic, iOS/Android), including onboarding flows, a corporate welfare integration via external REST API, and a maintenance request section",
-      "Implemented bulk action functionality and resolved critical demo-blocking bugs for an enterprise RSA (assisted living) management webapp",
-      "Contributed to an IoT climate control system — integrating room-level device bindings and building seasonal switching (summer/winter) with both single and bulk operation support",
-      "Led the full revamp of the company's corporate website using Next.js, TypeScript, and Tailwind CSS, restructuring content for B2B communication with SEO and metadata improvements",
-      "Designed UI mockups for the thermal plant control interface, presented internally and used as the implementation reference across the team",
+      "Frontend for real-time monitoring and control web platforms (WebSocket data, scheduling, graphical controls)",
+      "Feature modules for a cross-platform mobile app (iOS/Android) with external API integrations",
+      "UI mockups used by the team as implementation reference",
     ],
   },
 ];
@@ -28,14 +25,11 @@ const experienceIT: ExperienceItem[] = [
     location: "Da remoto, Italia",
     type: "work",
     description:
-      "Sviluppo frontend su più prodotti in un'azienda IoT e building automation. Contributo a piattaforme di gestione web, un'app mobile cross-platform (iOS/Android), interfacce di controllo real-time e il rifacimento del sito corporate — con Angular, React, Ionic e Next.js per clienti enterprise.",
+      "Sviluppo frontend per prodotti web e mobile in un'azienda IoT e building automation, con Angular, React, Ionic e Next.js.",
     highlights: [
-      "Costruito il frontend per una webapp di gestione degli impianti termici con dati WebSocket in tempo reale, un'interfaccia di controllo grafica e pianificazione settimanale delle operazioni di riscaldamento e raffreddamento",
-      "Sviluppato moduli funzionali per un'app mobile real estate (Ionic, iOS/Android), tra cui flussi di onboarding, un'integrazione welfare aziendale via REST API esterna e una sezione per le richieste di manutenzione",
-      "Implementato funzionalità di azioni bulk e risolto bug critici che bloccavano le demo per una webapp enterprise di gestione RSA (case di cura assistita)",
-      "Contributo a un sistema di climatizzazione IoT — integrando binding di dispositivi a livello di stanza e switching stagionale edificio (estate/inverno) con supporto per operazioni singole e massicce",
-      "Guidato il rifacimento completo del sito corporate aziendale con Next.js, TypeScript e Tailwind CSS, ristrutturando i contenuti per la comunicazione B2B con miglioramenti a SEO e metadata",
-      "Progettato mockup UI per l'interfaccia di controllo della centrale termica, presentati internamente e usati come riferimento di implementazione dal team",
+      "Frontend di piattaforme web di monitoraggio e controllo in tempo reale (dati WebSocket, pianificazione, controlli grafici)",
+      "Moduli funzionali per un'app mobile cross-platform (iOS/Android) con integrazioni API esterne",
+      "Mockup UI usati dal team come riferimento di implementazione",
     ],
   },
 ];

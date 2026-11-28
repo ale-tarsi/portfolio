@@ -35,6 +35,14 @@ export default function FinalCTA({ dict, locale = "en" }: FinalCTAProps) {
             <Button href={`/${locale}/about`} variant="outline" size="lg">
               {dict.secondary}
             </Button>
+            <a
+              href={`https://www.atavicolabs.com/${locale}#portfolio`}
+              target="_blank"
+              rel="noopener"
+              className="text-ink-secondary underline underline-offset-4 hover:text-ink ml-2"
+            >
+              {dict.studio}
+            </a>
           </div>
         </div>
       </div>
